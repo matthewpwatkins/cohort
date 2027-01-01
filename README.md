@@ -277,7 +277,7 @@ want it gone.
 Running sessions are unaffected by either — they are tmux sessions, and they
 keep running. Use `cohort kill --all` first if you want a clean slate.
 
-## Adcanced installation
+## Advanced installation
 
 There is nothing to set up afterwards, and the installer tells you so in as many
 words. It puts the command in whichever of `~/.local/bin` or `~/bin` your PATH
